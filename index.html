@@ -1,476 +1,611 @@
 <!DOCTYPE html>
 <html lang="en" data-theme="light">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Sweet Symphony — Handcrafted traditional Indian sweets, artisan bakery goods, custom celebration cakes, and festive gift boxes. Made fresh daily." />
-  <meta name="keywords" content="bakery, sweet shop, traditional sweets, custom cakes, wedding sweets, festive gift boxes, sourdough, croissants, pure ghee mithai" />
+  <meta name="description"
+    content="Sweet Symphony — Handcrafted traditional Indian sweets, artisan bakery goods, custom celebration cakes, and festive gift boxes. Made fresh daily." />
+  <meta name="keywords"
+    content="bakery, sweet shop, traditional sweets, custom cakes, wedding sweets, festive gift boxes, sourdough, croissants, pure ghee mithai" />
   <title>Sweet Symphony — Artisanal Bakery &amp; Traditional Sweets</title>
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🍰</text></svg>">
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🍰</text></svg>">
   <link rel="stylesheet" href="assets/css/style.css" />
   <link rel="stylesheet" href="assets/css/dark-mode.css" />
   <link id="rtl-stylesheet" rel="stylesheet" href="assets/css/rtl.css" disabled />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
 </head>
+
 <body>
 
-<!-- ══ HEADER ══ -->
-<header class="header" id="header">
-  <nav class="nav-container">
-    <!-- Brand -->
-    <a href="index.html" class="brand">
-      <div class="brand-logo">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:20px; height:20px; color:#fff; display:block;">
-          <path d="M6 15h12M4 20h16M12 4v4M12 11h.01M9 11h.01M15 11h.01" />
-          <rect x="5" y="8" width="14" height="7" rx="1" />
-          <rect x="3" y="15" width="18" height="5" rx="1" />
-        </svg>
-      </div>
-      <span class="brand-name">Sweet <span>Symphony</span></span>
-    </a>
-
-    <!-- Desktop Nav -->
-    <ul class="nav-menu">
-      <li><a href="index.html" class="nav-link active">Home</a></li>
-      <li><a href="pages/home2.html" class="nav-link">Home 2</a></li>
-      <li><a href="pages/about.html" class="nav-link">About</a></li>
-      <li><a href="pages/services.html" class="nav-link">Services</a></li>
-      <li><a href="pages/blog.html" class="nav-link">Blog</a></li>
-      <li><a href="pages/contact.html" class="nav-link">Contact</a></li>
-    </ul>
-
-    <!-- Desktop Actions -->
-    <div class="nav-actions">
-      <button class="nav-icon-btn" onclick="window.Scala.RTLManager.toggle()" title="Toggle RTL" aria-label="Toggle RTL" style="font-size: 0.78rem; font-weight: 550;">RTL</button>
-      <button class="nav-icon-btn" onclick="window.Scala.ThemeManager.toggle()" title="Toggle Theme" aria-label="Toggle theme">
-        <i class="theme-toggle-icon fas fa-moon"></i>
-      </button>
-      <a href="pages/login.html" class="btn btn-primary btn-sm">Login</a>
-    </div>
-
-    <!-- Hamburger (mobile) -->
-    <button class="hamburger" aria-label="Open menu" aria-expanded="false">
-      <span></span><span></span><span></span>
-    </button>
-  </nav>
-</header>
-
-<!-- Mobile Menu Overlay -->
-<div class="mobile-menu" role="dialog" aria-modal="true">
-  <button class="mobile-close" aria-label="Close menu"><i class="fas fa-times"></i></button>
-  <a href="index.html" class="nav-link active">Home</a>
-  <a href="pages/home2.html" class="nav-link">Home 2</a>
-  <a href="pages/about.html" class="nav-link">About</a>
-  <a href="pages/services.html" class="nav-link">Services</a>
-  <a href="pages/blog.html" class="nav-link">Blog</a>
-  <a href="pages/contact.html" class="nav-link">Contact</a>
-  <div class="mobile-menu-actions">
-    <div class="mobile-menu-row">
-      <button class="btn btn-ghost" onclick="window.Scala.RTLManager.toggle()" style="font-weight: 550;">RTL</button>
-      <button class="btn btn-ghost" onclick="window.Scala.ThemeManager.toggle()"><i class="theme-toggle-icon fas fa-moon"></i></button>
-    </div>
-    <a href="pages/login.html" class="btn btn-primary">Login</a>
-  </div>
-</div>
-
-<!-- ══ SECTION 1: HERO ══ -->
-<section class="hero" aria-label="Hero">
-  <div class="hero-bg">
-    <img src="https://www.visitutah.com/azure/cmsroot/visitutah/media/site-assets/three-season-photography/southwestern-utah/st-george/bonrue-bakery_st-george-bakery-dining_courtesy-bonrue-bakery_8.jpg" alt="Freshly baked artisan pastries and traditional sweets on display" loading="eager" />
-  </div>
-  <div class="hero-overlay"></div>
-  <div class="hero-particles"></div>
-
-  <div class="hero-container">
-    <div class="hero-content">
-      <div class="hero-badge">
-        <i class="fas fa-birthday-cake"></i>
-        <span>Artisanal Bakery &amp; Traditional Sweets</span>
-      </div>
-      <h1 class="hero-title">
-        Traditional Sweets
-        <span class="accent-text">Made Fresh Daily</span>
-      </h1>
-      <p class="hero-desc">
-        Indulge in warm, handcrafted pastries, custom celebration cakes, and authentic traditional Indian sweets made from pure ingredients.
-      </p>
-      <div class="hero-actions">
-        <a href="pages/contact.html" class="btn btn-primary btn-lg">
-          <i class="fas fa-shopping-basket"></i> Place Custom Order
-        </a>
-        <a href="pages/services.html" class="btn btn-ghost btn-lg">
-          <i class="fas fa-cookie-bite"></i> Explore Our Menu
-        </a>
-      </div>
-      <div class="hero-stats">
-        <div class="hero-stat">
-          <span class="hero-stat-number"><span data-counter data-target="50" data-suffix="+">50+</span></span>
-          <span class="hero-stat-label">Daily Fresh Items</span>
-        </div>
-        <div class="hero-stat">
-          <span class="hero-stat-number"><span data-counter data-target="25" data-suffix="+">25+</span></span>
-          <span class="hero-stat-label">Traditional Recipes</span>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ══ SECTION 2: FEATURES ══ -->
-<section class="section bg-secondary-section" aria-label="Why choose us">
-  <div class="container">
-    <div class="text-center animate-on-scroll">
-      <span class="section-label">Our Philosophy</span>
-      <h2 class="section-title">Purity Meets <em>Heritage</em></h2>
-      <p class="section-desc">We blend traditional culinary arts with modern hygiene standards, using only premium ingredients to create memorable treats.</p>
-    </div>
-    <div class="features-grid">
-      <div class="feature-card animate-on-scroll delay-1">
-        <div class="feature-card-img-wrapper">
-          <img src="https://images.unsplash.com/photo-1626132647523-66f5bf380027?q=80&w=800" alt="Authentic Sweets" class="feature-card-img" />
-        </div>
-        <div class="feature-card-content">
-          <div class="feature-icon"><i class="fas fa-cookie"></i></div>
-          <h3>Authentic Indian Mithai</h3>
-          <p>Handcrafted sweets made using pure cow ghee, organic cardamoms, and saffron, following classic family recipes.</p>
-        </div>
-      </div>
-      <div class="feature-card animate-on-scroll delay-2">
-        <div class="feature-card-img-wrapper">
-          <img src="https://images.unsplash.com/photo-1549931319-a545dcf3bc73?q=80&w=800" alt="Artisanal Breads" class="feature-card-img" />
-        </div>
-        <div class="feature-card-content">
-          <div class="feature-icon"><i class="fas fa-bread-slice"></i></div>
-          <h3>Artisanal Baked Breads</h3>
-          <p>Naturally leavened sourdough, crusty French baguettes, and soft morning buns baked fresh in our deck ovens.</p>
-        </div>
-      </div>
-      <div class="feature-card animate-on-scroll delay-3">
-        <div class="feature-card-img-wrapper">
-          <img src="https://images.unsplash.com/photo-1579372786545-d24232daf58c?q=80&w=800" alt="Baking Hygiene" class="feature-card-img" />
-        </div>
-        <div class="feature-card-content">
-          <div class="feature-icon"><i class="fas fa-hand-sparkles"></i></div>
-          <h3>100% Pure &amp; Hygienic</h3>
-          <p>Strict safety checks, dust-free prep areas, and premium ingredient testing for absolute freshness and safety.</p>
-        </div>
-      </div>
-      <div class="feature-card animate-on-scroll delay-4">
-        <div class="feature-card-img-wrapper">
-          <img src="https://brownsaltbakery.com/cdn/shop/products/IMG_5363_ed.jpg?v=1670580249" alt="Festive Gift Box" class="feature-card-img" />
-        </div>
-        <div class="feature-card-content">
-          <div class="feature-icon"><i class="fas fa-gift"></i></div>
-          <h3>Festive Gift Boxes</h3>
-          <p>Exquisitely styled dry fruit platters and custom sweet hampers tailored for weddings, Diwali, and corporate gifting.</p>
-        </div>
-      </div>
-      <div class="feature-card animate-on-scroll delay-5">
-        <div class="feature-card-img-wrapper">
-          <img src="https://kkcakkes.com/wp-content/uploads/2026/07/WhatsApp-Image-2026-07-28-at-11.10.25.jpeg" alt="Custom Cakes" class="feature-card-img" />
-        </div>
-        <div class="feature-card-content">
-          <div class="feature-icon"><i class="fas fa-birthday-cake"></i></div>
-          <h3>Celebration Cakes</h3>
-          <p>Custom-themed tiered cakes for birthdays, weddings, and milestones, customized with your favorite flavors.</p>
-        </div>
-      </div>
-      <div class="feature-card animate-on-scroll delay-1">
-        <div class="feature-card-img-wrapper">
-          <img src="https://content.jdmagicbox.com/comp/ujjain/i4/9999px734.x734.190722172301.e4i4/catalogue/shivay-catering-services-freeganj-ujjain-ujjain-caterers-442blr488h.jpg" alt="Bulk Order Dessert Catering" class="feature-card-img" />
-        </div>
-        <div class="feature-card-content">
-          <div class="feature-icon"><i class="fas fa-utensils"></i></div>
-          <h3>Bulk Event Catering</h3>
-          <p>Grand dessert table arrangements, live hot jalebi counters, and customized box packaging for events of all scales.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ══ SECTION 3: MENU COLLECTIONS ══ -->
-<section class="section" aria-label="Featured classes">
-  <div class="container">
-    <div class="text-center animate-on-scroll">
-      <span class="section-label">Our Specialties</span>
-      <h2 class="section-title">Explore Our Collections</h2>
-      <p class="section-desc">From time-honored traditional sweets to freshly baked French pastries, discover the perfect delicacy for every occasion.</p>
-    </div>
-    <div class="classes-grid home-classes-grid">
-      <!-- Traditional Sweets -->
-      <div class="class-card animate-on-scroll delay-1">
-        <div class="class-card-img">
-          <img src="https://blog.bigbasket.com/wp-content/uploads/2019/08/Indian-sweets.jpg" alt="Traditional Sweets" loading="lazy" />
-          <span class="class-badge">Heritage Mithai</span>
-        </div>
-        <div class="class-card-body">
-          <h3>Traditional Sweets</h3>
-          <p>Melt-in-your-mouth laddoos, rich kaju katli, and traditional mawa pedas prepared with organic cardamom and pure cow ghee.</p>
-          <div class="class-meta">
-            <span><i class="fas fa-sun"></i> Pure Cow Ghee</span>
-            <span><i class="fas fa-leaf"></i> 100% Vegetarian</span>
-            <span><i class="fas fa-box"></i> Festive Platters</span>
-          </div>
-          <div class="class-level">
-            <div class="level-dot filled"></div>
-            <div class="level-dot filled"></div>
-            <div class="level-dot filled"></div>
-            <div class="level-dot filled"></div>
-            <div class="level-dot"></div>
-          </div>
-          <div class="class-footer">
-            <span class="class-price">Premium Quality</span>
-            <a href="pages/services.html" class="btn btn-primary btn-sm">View Sweets</a>
-          </div>
-        </div>
-      </div>
-      <!-- Bakery Collection -->
-      <div class="class-card animate-on-scroll delay-2">
-        <div class="class-card-img">
-          <img src="https://b.zmtcdn.com/data/pictures/8/21822428/4e0a683a75e62899752c998a709143cc.jpg?fit=around|960:500&crop=960:500;*,*" alt="Artisanal Breads &amp; Pastries" loading="lazy" />
-          <span class="class-badge">Baked Daily</span>
-        </div>
-        <div class="class-card-body">
-          <h3>Artisanal Bakery</h3>
-          <p>Crispy butter croissants, naturally fermented sourdough loaves, flaky danishes, and sweet muffins baked fresh every morning.</p>
-          <div class="class-meta">
-            <span><i class="fas fa-bread-slice"></i> Sourdough Boules</span>
-            <span><i class="fas fa-fire"></i> Deck Oven Baked</span>
-            <span><i class="fas fa-cookie"></i> Butter Croissants</span>
-          </div>
-          <div class="class-level">
-            <div class="level-dot filled"></div>
-            <div class="level-dot filled"></div>
-            <div class="level-dot filled"></div>
-            <div class="level-dot filled"></div>
-            <div class="level-dot filled"></div>
-          </div>
-          <div class="class-footer">
-            <span class="class-price">Baked Fresh Daily</span>
-            <a href="pages/services.html" class="btn btn-primary btn-sm">View Bakery</a>
-          </div>
-        </div>
-      </div>
-      <!-- Celebration Collection -->
-      <div class="class-card animate-on-scroll delay-3">
-        <div class="class-card-img">
-          <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?q=80&w=800" alt="Custom Celebration Cakes &amp; Gifts" loading="lazy" />
-          <span class="class-badge">Made to Order</span>
-        </div>
-        <div class="class-card-body">
-          <h3>Celebration &amp; Gifts</h3>
-          <p>Decadent multi-tiered custom cakes, hand-picked dry fruit hampers, and luxury sweet boxes crafted for your milestones.</p>
-          <div class="class-meta">
-            <span><i class="fas fa-birthday-cake"></i> Custom Design</span>
-            <span><i class="fas fa-gift"></i> Luxury Gift Hampers</span>
-            <span><i class="fas fa-utensils"></i> Bulk Catering</span>
-          </div>
-          <div class="class-level">
-            <div class="level-dot filled"></div>
-            <div class="level-dot filled"></div>
-            <div class="level-dot filled"></div>
-            <div class="level-dot"></div>
-            <div class="level-dot"></div>
-          </div>
-          <div class="class-footer">
-            <span class="class-price">Custom Orders</span>
-            <a href="pages/services.html" class="btn btn-primary btn-sm">View Options</a>
-          </div>
-        </div>
-      </div>
-    </div>
-    <div class="text-center" style="margin-top:3rem;">
-      <a href="pages/services.html" class="btn btn-secondary btn-lg">Explore Our Process <i class="fas fa-arrow-right"></i></a>
-    </div>
-  </div>
-</section>
-
-<!-- ══ SECTION 4: SHOWCASE / GALLERY ══ -->
-<section class="section bg-secondary-section" aria-label="Student showcase">
-  <div class="container-lg">
-    <div class="text-center animate-on-scroll">
-      <span class="section-label">Bakehouse Gallery</span>
-      <h2 class="section-title">A Visual Feast</h2>
-      <p class="section-desc">Explore our freshly prepared treats, handcrafted traditional sweets, and custom-designed celebration cakes.</p>
-    </div>
-
-    <!-- Filter Buttons -->
-    <div style="display:flex;gap:0.75rem;justify-content:center;flex-wrap:wrap;margin-bottom:2rem;">
-      <button class="btn btn-primary btn-sm" data-filter="all">All Delicacies</button>
-      <button class="btn btn-secondary btn-sm" data-filter="wood">Sweets</button>
-      <button class="btn btn-secondary btn-sm" data-filter="steel">Breads &amp; Pastries</button>
-      <button class="btn btn-secondary btn-sm" data-filter="glass">Custom Cakes</button>
-    </div>
-
-    <div class="gallery-grid">
-      <div class="gallery-item" data-category="wood">
-        <img src="https://thebaklavabox.com/cdn/shop/files/hf_20260615_104803_787f280f-6a67-4871-a058-39da771d0b68.png?v=1781521085" alt="Assorted traditional Indian sweets mithai" loading="lazy" />
-        <div class="gallery-item-overlay"><i class="fas fa-expand"></i></div>
-      </div>
-      <div class="gallery-item" data-category="glass">
-        <img src="https://media.istockphoto.com/id/1472804545/photo/luxury-cake-table-decorations-for-celebrations.jpg?s=612x612&w=0&k=20&c=I-1UHsjzi7O3KL0m8aR7w_WY1dmTv8X5jtiE5evjld8=" alt="Elegant custom celebration cake" loading="lazy" />
-        <div class="gallery-item-overlay"><i class="fas fa-expand"></i></div>
-      </div>
-      <div class="gallery-item" data-category="steel">
-        <img src="https://www.seriouseats.com/thmb/9qXfRA4BdcvhlDDbAPVK3UxBBFQ=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/20251205-SEA-Croissants-DebbieWee-HERO-13-1-0da8589de5fc4885803198675db385d6.jpg" alt="Flaky golden French croissants" loading="lazy" />
-        <div class="gallery-item-overlay"><i class="fas fa-expand"></i></div>
-      </div>
-      <div class="gallery-item" data-category="wood">
-        <img src="https://homecookingshow.in/wp-content/uploads/2025/10/plated-gulab-jamun-served-with-syrup.webp" alt="Fresh syrup gulab jamuns in bowl" loading="lazy" />
-        <div class="gallery-item-overlay"><i class="fas fa-expand"></i></div>
-      </div>
-      <div class="gallery-item" data-category="steel">
-        <img src="https://gustowebzine.com/wp-content/uploads/2026/02/artisan-sourdough-bread-rustic-crusty-homemade-loaf.jpg" alt="Naturally fermented crusty sourdough loaf" loading="lazy" />
-        <div class="gallery-item-overlay"><i class="fas fa-expand"></i></div>
-      </div>
-      <div class="gallery-item" data-category="glass">
-        <img src="https://www.brides.com/thmb/_vTwCfwp_fIzjggrLVFCAvX2KAI=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc():focal(1249x0:1251x2)/r-910520ebc18144d6965a43ea4cf99db5.jpg" alt="Multi-tiered custom wedding cake" loading="lazy" />
-        <div class="gallery-item-overlay"><i class="fas fa-expand"></i></div>
-      </div>
-      <div class="gallery-item" data-category="glass">
-        <img src="https://static.vecteezy.com/system/resources/thumbnails/056/892/357/small/delicious-array-of-gourmet-cupcakes-and-desserts-displayed-on-a-rustic-wooden-board-photo.jpeg" alt="Delicious assorted gourmet cupcakes" loading="lazy" />
-        <div class="gallery-item-overlay"><i class="fas fa-expand"></i></div>
-      </div>
-      <div class="gallery-item" data-category="wood">
-        <img src="https://adscraft.in/cdn/shop/files/7_1db3a8f4-6abd-49f9-af8c-3ea58c4e4789.jpg?v=1782823598" alt="Premium festive sweet gift hamper box" loading="lazy" />
-        <div class="gallery-item-overlay"><i class="fas fa-expand"></i></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ══ SECTION 5: TESTIMONIALS ══ -->
-<section class="section" aria-label="Testimonials">
-  <div class="container">
-    <div class="text-center animate-on-scroll">
-      <span class="section-label">Testimonials</span>
-      <h2 class="section-title">What Sweet Lovers Say</h2>
-      <p class="section-desc">Hear from our regular patrons, local event hosts, and corporate clients about their sweet experiences.</p>
-    </div>
-    <div class="testimonials-grid">
-      <!-- Testimonial 1 -->
-      <div class="testimonial-card animate-on-scroll delay-1">
-        <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
-        <p class="testimonial-text">"Sweet Symphony is our absolute favorite partner for weddings and corporate events. Their sweet box packaging is stunning, and their custom cakes are always the highlight of the evening. Flawless taste and presentation!"</p>
-        <div class="testimonial-author">
-          <div class="testimonial-avatar"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRazKp9-alpCutWlL8a2ycCrYxdiLgFavVcfL10ey3MIsYiNl_4raBssTEC&s=10" alt="Sarah Jenkins" loading="lazy" /></div>
-          <div>
-            <div class="testimonial-name">Sarah Jenkins</div>
-            <div class="testimonial-role">Founder &amp; Lead Planner, Jenkins Events</div>
-          </div>
-        </div>
-      </div>
-      <!-- Testimonial 2 -->
-      <div class="testimonial-card animate-on-scroll delay-2">
-        <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
-        <p class="testimonial-text">"We ordered a custom 3-tiered cake and chocolate hampers for our silver anniversary. The team delivered it to the venue on time, and it was incredibly delicious! Our guests couldn't stop praising it."</p>
-        <div class="testimonial-author">
-          <div class="testimonial-avatar"><img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&q=80" alt="David Rostova" loading="lazy" /></div>
-          <div>
-            <div class="testimonial-name">David &amp; Elena Rostova</div>
-            <div class="testimonial-role">Homeowners, Bespoke Celebration</div>
-          </div>
-        </div>
-      </div>
-      <!-- Testimonial 3 -->
-      <div class="testimonial-card animate-on-scroll delay-3">
-        <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></div>
-        <p class="testimonial-text">"Their morning sourdough and cardamom jalebis are spectacular! I drop by almost every morning for my espresso and fresh croissants. Flawless quality and super warm service."</p>
-        <div class="testimonial-author">
-          <div class="testimonial-avatar"><img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?w=100&q=80" alt="Marcus Aurelius" loading="lazy" /></div>
-          <div>
-            <div class="testimonial-name">Marcus Aurelius</div>
-            <div class="testimonial-role">Regular Cafe Patron</div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- CTA Banner -->
-<section class="cta-banner" aria-label="Call to action">
-  <div class="container">
-    <span class="section-label" style="color:var(--accent);">Celebrate with Us</span>
-    <h2>Bring Sweetness to Your Celebrations</h2>
-    <p>From grand weddings to intimate birthday gatherings, let us handle your custom sweet boxes and dessert spreads to make your moments unforgettable.</p>
-    <div class="cta-actions">
-      <a href="pages/contact.html" class="btn btn-accent btn-lg"><i class="fas fa-shopping-basket"></i> Place Custom Order</a>
-      <a href="pages/contact.html" class="btn btn-ghost btn-lg"><i class="fas fa-phone"></i> Contact Our Baker</a>
-    </div>
-  </div>
-</section>
-
-<!-- ══ FOOTER ══ -->
-<footer class="footer" aria-label="Site footer">
-  <div class="footer-grid">
-    <div class="footer-brand">
-      <a href="index.html" class="brand" style="text-decoration: none; margin-bottom: 1.5rem; display: inline-flex; align-items: center;">
+  <!-- ══ HEADER ══ -->
+  <header class="header" id="header">
+    <nav class="nav-container">
+      <!-- Brand -->
+      <a href="index.html" class="brand">
         <div class="brand-logo">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:20px; height:20px; color:#fff; display:block;">
-            <path d="M6 15h12M4 20h16M12 4v4M12 11h.01M9 11h.01M15 11h.01" />
-            <rect x="5" y="8" width="14" height="7" rx="1" />
-            <rect x="3" y="15" width="18" height="5" rx="1" />
+          <svg viewBox="16 26 68 54" fill="none" xmlns="http://www.w3.org/2000/svg"
+            style="width:33px; height:33px; display:block;">
+            <path d="M26 44Q28.5 44 28.5 41.5Q28.5 44 31 44Q28.5 44 28.5 46.5Q28.5 44 26 44Z" fill="#ffffff" />
+            <path d="M20 54Q22.5 54 22.5 51.5Q22.5 54 25 54Q22.5 54 22.5 56.5Q22.5 54 20 54Z" fill="#ffffff" />
+            <path d="M41 38Q43 38 43 36Q43 38 45 38Q43 38 43 40Q43 38 41 38Z" fill="#ffffff" />
+            <path d="M55 38Q57 38 57 36Q57 38 59 38Q57 38 57 40Q57 38 55 38Z" fill="#ffffff" />
+            <path d="M69 44Q71.5 44 71.5 41.5Q71.5 44 74 44Q71.5 44 71.5 46.5Q71.5 44 69 44Z" fill="#ffffff" />
+            <path d="M75 54Q77.5 54 77.5 51.5Q77.5 54 80 54Q77.5 54 77.5 56.5Q77.5 54 75 54Z" fill="#ffffff" />
+            <circle cx="37" cy="41" r="1" fill="#ffffff" />
+            <circle cx="63" cy="41" r="1" fill="#ffffff" />
+            <circle cx="32" cy="50" r="1" fill="#ffffff" />
+            <circle cx="68" cy="50" r="1" fill="#ffffff" />
+            <path d="M50 31C49 33 48.5 35 50 37.5C51.5 35 51 33 50 31Z" fill="#ffffff" />
+            <path d="M50 38C48 40.5 45.5 42 49 44.5C52.5 42 52 40.5 50 38Z" fill="#ffffff" />
+            <path d="M48 42C44.5 40 43 43.5 48.5 44.5Z" fill="#ffffff" />
+            <path d="M52 42C55.5 40 57 43.5 51.5 44.5Z" fill="#ffffff" />
+            <path d="M39 44C39 42.5 61 42.5 61 44V51.5C61 53.5 39 53.5 39 51.5Z" fill="#ffffff" fill-opacity="0.2"
+              stroke="#ffffff" stroke-width="1.8" />
+            <path d="M39 44C39 45.5 61 45.5 61 44" stroke="#ffffff" stroke-width="1.8" />
+            <path d="M39.5 48.5C42.5 51 45.5 51 48.5 48.5C51.5 51 54.5 51 57.5 48.5C59.5 50 60.5 49.5 60.5 48.5"
+              stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" fill="none" />
+            <path d="M34.5 51C34.5 49 65.5 49 65.5 51V60.5C65.5 63 34.5 63 34.5 60.5Z" fill="#ffffff" fill-opacity="0.2"
+              stroke="#ffffff" stroke-width="1.8" />
+            <path d="M34.5 51C34.5 53 65.5 53 65.5 51" stroke="#ffffff" stroke-width="1.8" />
+            <path d="M35 56.5C39 60 43.5 60 48 56.5C52.5 60 57 60 61 56.5C63.5 58.5 65 57.5 65 56.5" stroke="#ffffff"
+              stroke-width="1.8" stroke-linecap="round" fill="none" />
+            <path d="M29.5 59.5C29.5 57 70.5 57 70.5 59.5V70C70.5 73.5 29.5 73.5 29.5 70Z" fill="#ffffff"
+              fill-opacity="0.2" stroke="#ffffff" stroke-width="1.8" />
+            <path d="M29.5 59.5C29.5 62 70.5 62 70.5 59.5" stroke="#ffffff" stroke-width="1.8" />
+            <path d="M30 65C35 70 41 70 47.5 65C54 70 60 70 65 65C68 67.5 70 66.5 70 65" stroke="#ffffff"
+              stroke-width="1.8" stroke-linecap="round" fill="none" />
+            <path d="M27 72C27 70 73 70 73 72C73 74.5 27 74.5 27 72Z" fill="#ffffff" fill-opacity="0.4" stroke="#ffffff"
+              stroke-width="1.6" />
+            <path d="M25 75C25 73 75 73 75 75C75 77.5 25 77.5 25 75Z" fill="#ffffff" fill-opacity="0.6" stroke="#ffffff"
+              stroke-width="1.6" />
           </svg>
         </div>
         <span class="brand-name">Sweet <span>Symphony</span></span>
       </a>
-      <p class="footer-desc">Handcrafting traditional Indian sweets, premium baked goods, custom celebration cakes, and exquisite gift boxes made fresh daily.</p>
-      <div class="social-links">
-        <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-        <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
-        <a href="#" class="social-link" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
-        <a href="#" class="social-link" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+
+      <!-- Desktop Nav -->
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link active">Home</a></li>
+        <li><a href="pages/home2.html" class="nav-link">Home 2</a></li>
+        <li><a href="pages/about.html" class="nav-link">About</a></li>
+        <li><a href="pages/services.html" class="nav-link">Services</a></li>
+        <li><a href="pages/blog.html" class="nav-link">Blog</a></li>
+        <li><a href="pages/contact.html" class="nav-link">Contact</a></li>
+      </ul>
+
+      <!-- Desktop Actions -->
+      <div class="nav-actions">
+        <button class="nav-icon-btn" onclick="window.Scala.RTLManager.toggle()" title="Toggle RTL"
+          aria-label="Toggle RTL" style="font-size: 0.78rem; font-weight: 550;">RTL</button>
+        <button class="nav-icon-btn" onclick="window.Scala.ThemeManager.toggle()" title="Toggle Theme"
+          aria-label="Toggle theme">
+          <i class="theme-toggle-icon fas fa-moon"></i>
+        </button>
+        <a href="pages/login.html" class="btn btn-primary btn-sm">Login</a>
+      </div>
+
+      <!-- Hamburger (mobile) -->
+      <button class="hamburger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- Mobile Menu Overlay -->
+  <div class="mobile-menu" role="dialog" aria-modal="true">
+    <button class="mobile-close" aria-label="Close menu"><i class="fas fa-times"></i></button>
+    <a href="index.html" class="nav-link active">Home</a>
+    <a href="pages/home2.html" class="nav-link">Home 2</a>
+    <a href="pages/about.html" class="nav-link">About</a>
+    <a href="pages/services.html" class="nav-link">Services</a>
+    <a href="pages/blog.html" class="nav-link">Blog</a>
+    <a href="pages/contact.html" class="nav-link">Contact</a>
+    <div class="mobile-menu-actions">
+      <div class="mobile-menu-row">
+        <button class="btn btn-ghost" onclick="window.Scala.RTLManager.toggle()" style="font-weight: 550;">RTL</button>
+        <button class="btn btn-ghost" onclick="window.Scala.ThemeManager.toggle()"><i
+            class="theme-toggle-icon fas fa-moon"></i></button>
+      </div>
+      <a href="pages/login.html" class="btn btn-primary">Login</a>
+    </div>
+  </div>
+
+  <!-- ══ SECTION 1: HERO ══ -->
+  <section class="hero" aria-label="Hero">
+    <div class="hero-bg">
+      <img
+        src="https://www.visitutah.com/azure/cmsroot/visitutah/media/site-assets/three-season-photography/southwestern-utah/st-george/bonrue-bakery_st-george-bakery-dining_courtesy-bonrue-bakery_8.jpg"
+        alt="Freshly baked artisan pastries and traditional sweets on display" loading="eager" />
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="hero-particles"></div>
+
+    <div class="hero-container">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <i class="fas fa-birthday-cake"></i>
+          <span>Artisanal Bakery &amp; Traditional Sweets</span>
+        </div>
+        <h1 class="hero-title">
+          Traditional Sweets
+          <span class="accent-text">Made Fresh Daily</span>
+        </h1>
+        <p class="hero-desc">
+          Indulge in warm, handcrafted pastries, custom celebration cakes, and authentic traditional Indian sweets made
+          from pure ingredients.
+        </p>
+        <div class="hero-actions">
+          <a href="pages/contact.html" class="btn btn-primary btn-lg">
+            <i class="fas fa-shopping-basket"></i> Place Custom Order
+          </a>
+          <a href="pages/services.html" class="btn btn-ghost btn-lg">
+            <i class="fas fa-cookie-bite"></i> Explore Our Menu
+          </a>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <span class="hero-stat-number"><span data-counter data-target="50" data-suffix="+">50+</span></span>
+            <span class="hero-stat-label">Daily Fresh Items</span>
+          </div>
+          <div class="hero-stat">
+            <span class="hero-stat-number"><span data-counter data-target="25" data-suffix="+">25+</span></span>
+            <span class="hero-stat-label">Traditional Recipes</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ SECTION 2: FEATURES ══ -->
+  <section class="section bg-secondary-section" aria-label="Why choose us">
+    <div class="container">
+      <div class="text-center animate-on-scroll">
+        <span class="section-label">Our Philosophy</span>
+        <h2 class="section-title">Purity Meets <em>Heritage</em></h2>
+        <p class="section-desc">We blend traditional culinary arts with modern hygiene standards, using only premium
+          ingredients to create memorable treats.</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card animate-on-scroll delay-1">
+          <div class="feature-card-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1626132647523-66f5bf380027?q=80&w=800" alt="Authentic Sweets"
+              class="feature-card-img" />
+          </div>
+          <div class="feature-card-content">
+            <div class="feature-icon"><i class="fas fa-cookie"></i></div>
+            <h3>Authentic Indian Mithai</h3>
+            <p>Handcrafted sweets made using pure cow ghee, organic cardamoms, and saffron, following classic family
+              recipes.</p>
+          </div>
+        </div>
+        <div class="feature-card animate-on-scroll delay-2">
+          <div class="feature-card-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1549931319-a545dcf3bc73?q=80&w=800" alt="Artisanal Breads"
+              class="feature-card-img" />
+          </div>
+          <div class="feature-card-content">
+            <div class="feature-icon"><i class="fas fa-bread-slice"></i></div>
+            <h3>Artisanal Baked Breads</h3>
+            <p>Naturally leavened sourdough, crusty French baguettes, and soft morning buns baked fresh in our deck
+              ovens.</p>
+          </div>
+        </div>
+        <div class="feature-card animate-on-scroll delay-3">
+          <div class="feature-card-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1579372786545-d24232daf58c?q=80&w=800" alt="Baking Hygiene"
+              class="feature-card-img" />
+          </div>
+          <div class="feature-card-content">
+            <div class="feature-icon"><i class="fas fa-hand-sparkles"></i></div>
+            <h3>100% Pure &amp; Hygienic</h3>
+            <p>Strict safety checks, dust-free prep areas, and premium ingredient testing for absolute freshness and
+              safety.</p>
+          </div>
+        </div>
+        <div class="feature-card animate-on-scroll delay-4">
+          <div class="feature-card-img-wrapper">
+            <img src="https://brownsaltbakery.com/cdn/shop/products/IMG_5363_ed.jpg?v=1670580249" alt="Festive Gift Box"
+              class="feature-card-img" />
+          </div>
+          <div class="feature-card-content">
+            <div class="feature-icon"><i class="fas fa-gift"></i></div>
+            <h3>Festive Gift Boxes</h3>
+            <p>Exquisitely styled dry fruit platters and custom sweet hampers tailored for weddings, Diwali, and
+              corporate gifting.</p>
+          </div>
+        </div>
+        <div class="feature-card animate-on-scroll delay-5">
+          <div class="feature-card-img-wrapper">
+            <img src="https://kkcakkes.com/wp-content/uploads/2026/07/WhatsApp-Image-2026-07-28-at-11.10.25.jpeg"
+              alt="Custom Cakes" class="feature-card-img" />
+          </div>
+          <div class="feature-card-content">
+            <div class="feature-icon"><i class="fas fa-birthday-cake"></i></div>
+            <h3>Celebration Cakes</h3>
+            <p>Custom-themed tiered cakes for birthdays, weddings, and milestones, customized with your favorite
+              flavors.</p>
+          </div>
+        </div>
+        <div class="feature-card animate-on-scroll delay-1">
+          <div class="feature-card-img-wrapper">
+            <img
+              src="https://content.jdmagicbox.com/comp/ujjain/i4/9999px734.x734.190722172301.e4i4/catalogue/shivay-catering-services-freeganj-ujjain-ujjain-caterers-442blr488h.jpg"
+              alt="Bulk Order Dessert Catering" class="feature-card-img" />
+          </div>
+          <div class="feature-card-content">
+            <div class="feature-icon"><i class="fas fa-utensils"></i></div>
+            <h3>Bulk Event Catering</h3>
+            <p>Grand dessert table arrangements, live hot jalebi counters, and customized box packaging for events of
+              all scales.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ SECTION 3: MENU COLLECTIONS ══ -->
+  <section class="section" aria-label="Featured classes">
+    <div class="container">
+      <div class="text-center animate-on-scroll">
+        <span class="section-label">Our Specialties</span>
+        <h2 class="section-title">Explore Our Collections</h2>
+        <p class="section-desc">From time-honored traditional sweets to freshly baked French pastries, discover the
+          perfect delicacy for every occasion.</p>
+      </div>
+      <div class="classes-grid home-classes-grid">
+        <!-- Traditional Sweets -->
+        <div class="class-card animate-on-scroll delay-1">
+          <div class="class-card-img">
+            <img src="https://blog.bigbasket.com/wp-content/uploads/2019/08/Indian-sweets.jpg" alt="Traditional Sweets"
+              loading="lazy" />
+            <span class="class-badge">Heritage Mithai</span>
+          </div>
+          <div class="class-card-body">
+            <h3>Traditional Sweets</h3>
+            <p>Melt-in-your-mouth laddoos, rich kaju katli, and traditional mawa pedas prepared with organic cardamom
+              and pure cow ghee.</p>
+            <div class="class-meta">
+              <span><i class="fas fa-sun"></i> Pure Cow Ghee</span>
+              <span><i class="fas fa-leaf"></i> 100% Vegetarian</span>
+              <span><i class="fas fa-box"></i> Festive Platters</span>
+            </div>
+            <div class="class-level">
+              <div class="level-dot filled"></div>
+              <div class="level-dot filled"></div>
+              <div class="level-dot filled"></div>
+              <div class="level-dot filled"></div>
+              <div class="level-dot"></div>
+            </div>
+            <div class="class-footer">
+              <span class="class-price">Premium Quality</span>
+              <a href="pages/services.html" class="btn btn-primary btn-sm">View Sweets</a>
+            </div>
+          </div>
+        </div>
+        <!-- Bakery Collection -->
+        <div class="class-card animate-on-scroll delay-2">
+          <div class="class-card-img">
+            <img
+              src="https://b.zmtcdn.com/data/pictures/8/21822428/4e0a683a75e62899752c998a709143cc.jpg?fit=around|960:500&crop=960:500;*,*"
+              alt="Artisanal Breads &amp; Pastries" loading="lazy" />
+            <span class="class-badge">Baked Daily</span>
+          </div>
+          <div class="class-card-body">
+            <h3>Artisanal Bakery</h3>
+            <p>Crispy butter croissants, naturally fermented sourdough loaves, flaky danishes, and sweet muffins baked
+              fresh every morning.</p>
+            <div class="class-meta">
+              <span><i class="fas fa-bread-slice"></i> Sourdough Boules</span>
+              <span><i class="fas fa-fire"></i> Deck Oven Baked</span>
+              <span><i class="fas fa-cookie"></i> Butter Croissants</span>
+            </div>
+            <div class="class-level">
+              <div class="level-dot filled"></div>
+              <div class="level-dot filled"></div>
+              <div class="level-dot filled"></div>
+              <div class="level-dot filled"></div>
+              <div class="level-dot filled"></div>
+            </div>
+            <div class="class-footer">
+              <span class="class-price">Baked Fresh Daily</span>
+              <a href="pages/services.html" class="btn btn-primary btn-sm">View Bakery</a>
+            </div>
+          </div>
+        </div>
+        <!-- Celebration Collection -->
+        <div class="class-card animate-on-scroll delay-3">
+          <div class="class-card-img">
+            <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?q=80&w=800"
+              alt="Custom Celebration Cakes &amp; Gifts" loading="lazy" />
+            <span class="class-badge">Made to Order</span>
+          </div>
+          <div class="class-card-body">
+            <h3>Celebration &amp; Gifts</h3>
+            <p>Decadent multi-tiered custom cakes, hand-picked dry fruit hampers, and luxury sweet boxes crafted for
+              your milestones.</p>
+            <div class="class-meta">
+              <span><i class="fas fa-birthday-cake"></i> Custom Design</span>
+              <span><i class="fas fa-gift"></i> Luxury Gift Hampers</span>
+              <span><i class="fas fa-utensils"></i> Bulk Catering</span>
+            </div>
+            <div class="class-level">
+              <div class="level-dot filled"></div>
+              <div class="level-dot filled"></div>
+              <div class="level-dot filled"></div>
+              <div class="level-dot"></div>
+              <div class="level-dot"></div>
+            </div>
+            <div class="class-footer">
+              <span class="class-price">Custom Orders</span>
+              <a href="pages/services.html" class="btn btn-primary btn-sm">View Options</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="text-center" style="margin-top:3rem;">
+        <a href="pages/services.html" class="btn btn-secondary btn-lg">Explore Our Process <i
+            class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ SECTION 4: SHOWCASE / GALLERY ══ -->
+  <section class="section bg-secondary-section" aria-label="Student showcase">
+    <div class="container-lg">
+      <div class="text-center animate-on-scroll">
+        <span class="section-label">Bakehouse Gallery</span>
+        <h2 class="section-title">A Visual Feast</h2>
+        <p class="section-desc">Explore our freshly prepared treats, handcrafted traditional sweets, and custom-designed
+          celebration cakes.</p>
+      </div>
+
+      <!-- Filter Buttons -->
+      <div style="display:flex;gap:0.75rem;justify-content:center;flex-wrap:wrap;margin-bottom:2rem;">
+        <button class="btn btn-primary btn-sm" data-filter="all">All Delicacies</button>
+        <button class="btn btn-secondary btn-sm" data-filter="sweets">Sweets</button>
+        <button class="btn btn-secondary btn-sm" data-filter="pastries">Breads &amp; Pastries</button>
+        <button class="btn btn-secondary btn-sm" data-filter="cakes">Custom Cakes</button>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="gallery-item" data-category="sweets">
+          <img
+            src="https://thebaklavabox.com/cdn/shop/files/hf_20260615_104803_787f280f-6a67-4871-a058-39da771d0b68.png?v=1781521085"
+            alt="Assorted traditional Indian sweets mithai" loading="lazy" />
+          <div class="gallery-item-overlay"><i class="fas fa-expand"></i></div>
+        </div>
+        <div class="gallery-item" data-category="cakes">
+          <img
+            src="https://media.istockphoto.com/id/1472804545/photo/luxury-cake-table-decorations-for-celebrations.jpg?s=612x612&w=0&k=20&c=I-1UHsjzi7O3KL0m8aR7w_WY1dmTv8X5jtiE5evjld8="
+            alt="Elegant custom celebration cake" loading="lazy" />
+          <div class="gallery-item-overlay"><i class="fas fa-expand"></i></div>
+        </div>
+        <div class="gallery-item" data-category="pastries">
+          <img
+            src="https://www.seriouseats.com/thmb/9qXfRA4BdcvhlDDbAPVK3UxBBFQ=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/20251205-SEA-Croissants-DebbieWee-HERO-13-1-0da8589de5fc4885803198675db385d6.jpg"
+            alt="Flaky golden French croissants" loading="lazy" />
+          <div class="gallery-item-overlay"><i class="fas fa-expand"></i></div>
+        </div>
+        <div class="gallery-item" data-category="sweets">
+          <img src="https://homecookingshow.in/wp-content/uploads/2025/10/plated-gulab-jamun-served-with-syrup.webp"
+            alt="Fresh syrup gulab jamuns in bowl" loading="lazy" />
+          <div class="gallery-item-overlay"><i class="fas fa-expand"></i></div>
+        </div>
+        <div class="gallery-item" data-category="pastries">
+          <img
+            src="https://gustowebzine.com/wp-content/uploads/2026/02/artisan-sourdough-bread-rustic-crusty-homemade-loaf.jpg"
+            alt="Naturally fermented crusty sourdough loaf" loading="lazy" />
+          <div class="gallery-item-overlay"><i class="fas fa-expand"></i></div>
+        </div>
+        <div class="gallery-item" data-category="cakes">
+          <img
+            src="https://www.brides.com/thmb/_vTwCfwp_fIzjggrLVFCAvX2KAI=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc():focal(1249x0:1251x2)/r-910520ebc18144d6965a43ea4cf99db5.jpg"
+            alt="Multi-tiered custom wedding cake" loading="lazy" />
+          <div class="gallery-item-overlay"><i class="fas fa-expand"></i></div>
+        </div>
+        <div class="gallery-item" data-category="pastries">
+          <img
+            src="https://static.vecteezy.com/system/resources/thumbnails/056/892/357/small/delicious-array-of-gourmet-cupcakes-and-desserts-displayed-on-a-rustic-wooden-board-photo.jpeg"
+            alt="Delicious assorted gourmet cupcakes" loading="lazy" />
+          <div class="gallery-item-overlay"><i class="fas fa-expand"></i></div>
+        </div>
+        <div class="gallery-item" data-category="sweets">
+          <img src="https://adscraft.in/cdn/shop/files/7_1db3a8f4-6abd-49f9-af8c-3ea58c4e4789.jpg?v=1782823598"
+            alt="Premium festive sweet gift hamper box" loading="lazy" />
+          <div class="gallery-item-overlay"><i class="fas fa-expand"></i></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ SECTION 5: TESTIMONIALS ══ -->
+  <section class="section" aria-label="Testimonials">
+    <div class="container">
+      <div class="text-center animate-on-scroll">
+        <span class="section-label">Testimonials</span>
+        <h2 class="section-title">What Sweet Lovers Say</h2>
+        <p class="section-desc">Hear from our regular patrons, local event hosts, and corporate clients about their
+          sweet experiences.</p>
+      </div>
+      <div class="testimonials-grid">
+        <!-- Testimonial 1 -->
+        <div class="testimonial-card animate-on-scroll delay-1">
+          <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+              class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+          <p class="testimonial-text">"Sweet Symphony is our absolute favorite partner for weddings and corporate
+            events. Their sweet box packaging is stunning, and their custom cakes are always the highlight of the
+            evening. Flawless taste and presentation!"</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar"><img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRazKp9-alpCutWlL8a2ycCrYxdiLgFavVcfL10ey3MIsYiNl_4raBssTEC&s=10"
+                alt="Sarah Jenkins" loading="lazy" /></div>
+            <div>
+              <div class="testimonial-name">Sarah Jenkins</div>
+              <div class="testimonial-role">Founder &amp; Lead Planner, Jenkins Events</div>
+            </div>
+          </div>
+        </div>
+        <!-- Testimonial 2 -->
+        <div class="testimonial-card animate-on-scroll delay-2">
+          <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+              class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+          <p class="testimonial-text">"We ordered a custom 3-tiered cake and chocolate hampers for our silver
+            anniversary. The team delivered it to the venue on time, and it was incredibly delicious! Our guests
+            couldn't stop praising it."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar"><img
+                src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&q=80" alt="David Rostova"
+                loading="lazy" /></div>
+            <div>
+              <div class="testimonial-name">David &amp; Elena Rostova</div>
+              <div class="testimonial-role">Homeowners, Bespoke Celebration</div>
+            </div>
+          </div>
+        </div>
+        <!-- Testimonial 3 -->
+        <div class="testimonial-card animate-on-scroll delay-3">
+          <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+              class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></div>
+          <p class="testimonial-text">"Their morning sourdough and cardamom jalebis are spectacular! I drop by almost
+            every morning for my espresso and fresh croissants. Flawless quality and super warm service."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar"><img
+                src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?w=100&q=80" alt="Marcus Aurelius"
+                loading="lazy" /></div>
+            <div>
+              <div class="testimonial-name">Marcus Aurelius</div>
+              <div class="testimonial-role">Regular Cafe Patron</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Banner -->
+  <section class="cta-banner" aria-label="Call to action">
+    <div class="container">
+      <span class="section-label" style="color:var(--accent);">Celebrate with Us</span>
+      <h2>Bring Sweetness to Your Celebrations</h2>
+      <p>From grand weddings to intimate birthday gatherings, let us handle your custom sweet boxes and dessert spreads
+        to make your moments unforgettable.</p>
+      <div class="cta-actions">
+        <a href="pages/contact.html" class="btn btn-accent btn-lg"><i class="fas fa-shopping-basket"></i> Place Custom
+          Order</a>
+        <a href="pages/contact.html" class="btn btn-ghost btn-lg"><i class="fas fa-phone"></i> Contact Our Baker</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ FOOTER ══ -->
+  <footer class="footer" aria-label="Site footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="brand"
+          style="text-decoration: none; margin-bottom: 1.5rem; display: inline-flex; align-items: center;">
+          <div class="brand-logo">
+            <svg viewBox="16 26 68 54" fill="none" xmlns="http://www.w3.org/2000/svg"
+              style="width:33px; height:33px; display:block;">
+              <path d="M26 44Q28.5 44 28.5 41.5Q28.5 44 31 44Q28.5 44 28.5 46.5Q28.5 44 26 44Z" fill="#ffffff" />
+              <path d="M20 54Q22.5 54 22.5 51.5Q22.5 54 25 54Q22.5 54 22.5 56.5Q22.5 54 20 54Z" fill="#ffffff" />
+              <path d="M41 38Q43 38 43 36Q43 38 45 38Q43 38 43 40Q43 38 41 38Z" fill="#ffffff" />
+              <path d="M55 38Q57 38 57 36Q57 38 59 38Q57 38 57 40Q57 38 55 38Z" fill="#ffffff" />
+              <path d="M69 44Q71.5 44 71.5 41.5Q71.5 44 74 44Q71.5 44 71.5 46.5Q71.5 44 69 44Z" fill="#ffffff" />
+              <path d="M75 54Q77.5 54 77.5 51.5Q77.5 54 80 54Q77.5 54 77.5 56.5Q77.5 54 75 54Z" fill="#ffffff" />
+              <circle cx="37" cy="41" r="1" fill="#ffffff" />
+              <circle cx="63" cy="41" r="1" fill="#ffffff" />
+              <circle cx="32" cy="50" r="1" fill="#ffffff" />
+              <circle cx="68" cy="50" r="1" fill="#ffffff" />
+              <path d="M50 31C49 33 48.5 35 50 37.5C51.5 35 51 33 50 31Z" fill="#ffffff" />
+              <path d="M50 38C48 40.5 45.5 42 49 44.5C52.5 42 52 40.5 50 38Z" fill="#ffffff" />
+              <path d="M48 42C44.5 40 43 43.5 48.5 44.5Z" fill="#ffffff" />
+              <path d="M52 42C55.5 40 57 43.5 51.5 44.5Z" fill="#ffffff" />
+              <path d="M39 44C39 42.5 61 42.5 61 44V51.5C61 53.5 39 53.5 39 51.5Z" fill="#ffffff" fill-opacity="0.2"
+                stroke="#ffffff" stroke-width="1.8" />
+              <path d="M39 44C39 45.5 61 45.5 61 44" stroke="#ffffff" stroke-width="1.8" />
+              <path d="M39.5 48.5C42.5 51 45.5 51 48.5 48.5C51.5 51 54.5 51 57.5 48.5C59.5 50 60.5 49.5 60.5 48.5"
+                stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" fill="none" />
+              <path d="M34.5 51C34.5 49 65.5 49 65.5 51V60.5C65.5 63 34.5 63 34.5 60.5Z" fill="#ffffff"
+                fill-opacity="0.2" stroke="#ffffff" stroke-width="1.8" />
+              <path d="M34.5 51C34.5 53 65.5 53 65.5 51" stroke="#ffffff" stroke-width="1.8" />
+              <path d="M35 56.5C39 60 43.5 60 48 56.5C52.5 60 57 60 61 56.5C63.5 58.5 65 57.5 65 56.5" stroke="#ffffff"
+                stroke-width="1.8" stroke-linecap="round" fill="none" />
+              <path d="M29.5 59.5C29.5 57 70.5 57 70.5 59.5V70C70.5 73.5 29.5 73.5 29.5 70Z" fill="#ffffff"
+                fill-opacity="0.2" stroke="#ffffff" stroke-width="1.8" />
+              <path d="M29.5 59.5C29.5 62 70.5 62 70.5 59.5" stroke="#ffffff" stroke-width="1.8" />
+              <path d="M30 65C35 70 41 70 47.5 65C54 70 60 70 65 65C68 67.5 70 66.5 70 65" stroke="#ffffff"
+                stroke-width="1.8" stroke-linecap="round" fill="none" />
+              <path d="M27 72C27 70 73 70 73 72C73 74.5 27 74.5 27 72Z" fill="#ffffff" fill-opacity="0.4"
+                stroke="#ffffff" stroke-width="1.6" />
+              <path d="M25 75C25 73 75 73 75 75C75 77.5 25 77.5 25 75Z" fill="#ffffff" fill-opacity="0.6"
+                stroke="#ffffff" stroke-width="1.6" />
+            </svg>
+          </div>
+          <span class="brand-name">Sweet <span>Symphony</span></span>
+        </a>
+        <p class="footer-desc">Handcrafting traditional Indian sweets, premium baked goods, custom celebration cakes,
+          and exquisite gift boxes made fresh daily.</p>
+        <div class="social-links">
+          <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="social-link" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          <a href="#" class="social-link" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+        </div>
+      </div>
+
+      <div>
+        <h4 class="footer-heading">Explore</h4>
+        <ul class="footer-links">
+          <li><a href="index.html" class="footer-link">Home</a></li>
+          <li><a href="pages/about.html" class="footer-link">About Us</a></li>
+          <li><a href="pages/services.html" class="footer-link">Our Services &amp; Menu</a></li>
+          <li><a href="pages/blog.html" class="footer-link">Bakehouse Insights</a></li>
+          <li><a href="pages/contact.html" class="footer-link">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="footer-heading">Our Menu</h4>
+        <ul class="footer-links">
+          <li><a href="pages/services.html" class="footer-link">Traditional Sweets</a></li>
+          <li><a href="pages/services.html" class="footer-link">Artisanal Bakery</a></li>
+          <li><a href="pages/services.html" class="footer-link">Celebration Cakes</a></li>
+          <li><a href="pages/services.html" class="footer-link">Festive Gift Boxes</a></li>
+          <li><a href="pages/services.html" class="footer-link">Event Dessert Tables</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="footer-heading">Contact Info</h4>
+        <ul class="footer-links">
+          <li><a href="tel:+919876543210" class="footer-link"><i class="fas fa-phone"
+                style="width:16px;color:var(--accent)"></i> +91 98765 43210</a></li>
+          <li><a href="mailto:new@sweetsymphony.in" class="footer-link"><i class="fas fa-envelope"
+                style="width:16px;color:var(--accent)"></i> new@sweetsymphony.in</a></li>
+          <li><a href="#" class="footer-link"><i class="fas fa-map-marker-alt"
+                style="width:16px;color:var(--accent)"></i> Anna Nagar, Chennai</a></li>
+          <li><a href="#" class="footer-link"><i class="fas fa-clock" style="width:16px;color:var(--accent)"></i>
+              Mon–Sun: 8AM–9PM</a></li>
+        </ul>
       </div>
     </div>
 
-    <div>
-      <h4 class="footer-heading">Explore</h4>
-      <ul class="footer-links">
-        <li><a href="index.html" class="footer-link">Home</a></li>
-        <li><a href="pages/about.html" class="footer-link">About Us</a></li>
-        <li><a href="pages/services.html" class="footer-link">Our Services &amp; Menu</a></li>
-        <li><a href="pages/blog.html" class="footer-link">Bakehouse Insights</a></li>
-        <li><a href="pages/contact.html" class="footer-link">Contact Us</a></li>
-      </ul>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Sweet Symphony. All rights reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Hygiene Certification</a>
+      </div>
     </div>
+  </footer>
 
-    <div>
-      <h4 class="footer-heading">Our Menu</h4>
-      <ul class="footer-links">
-        <li><a href="pages/services.html" class="footer-link">Traditional Sweets</a></li>
-        <li><a href="pages/services.html" class="footer-link">Artisanal Bakery</a></li>
-        <li><a href="pages/services.html" class="footer-link">Celebration Cakes</a></li>
-        <li><a href="pages/services.html" class="footer-link">Festive Gift Boxes</a></li>
-        <li><a href="pages/services.html" class="footer-link">Event Dessert Tables</a></li>
-      </ul>
-    </div>
+  <!-- Back to Top -->
+  <button class="back-to-top" aria-label="Back to top"><i class="fas fa-chevron-up"></i></button>
 
-    <div>
-      <h4 class="footer-heading">Contact Info</h4>
-      <ul class="footer-links">
-        <li><a href="tel:+919876543210" class="footer-link"><i class="fas fa-phone" style="width:16px;color:var(--accent)"></i> +91 98765 43210</a></li>
-        <li><a href="mailto:new@sweetsymphony.in" class="footer-link"><i class="fas fa-envelope" style="width:16px;color:var(--accent)"></i> new@sweetsymphony.in</a></li>
-        <li><a href="#" class="footer-link"><i class="fas fa-map-marker-alt" style="width:16px;color:var(--accent)"></i> Anna Nagar, Chennai</a></li>
-        <li><a href="#" class="footer-link"><i class="fas fa-clock" style="width:16px;color:var(--accent)"></i> Mon–Sun: 8AM–9PM</a></li>
-      </ul>
-    </div>
-  </div>
-
-  <div class="footer-bottom">
-    <p>&copy; 2026 Sweet Symphony. All rights reserved.</p>
-    <div class="footer-bottom-links">
-      <a href="#">Privacy Policy</a>
-      <a href="#">Terms of Service</a>
-      <a href="#">Hygiene Certification</a>
-    </div>
-  </div>
-</footer>
-
-<!-- Back to Top -->
-<button class="back-to-top" aria-label="Back to top"><i class="fas fa-chevron-up"></i></button>
-
-<script src="assets/js/main.js"></script>
+  <script src="assets/js/main.js"></script>
 </body>
+
 </html>

@@ -393,6 +393,71 @@ const GalleryFilter = (() => {
   return { init };
 })();
 
+// ── Gallery Lightbox ──
+const GalleryLightbox = (() => {
+  const init = () => {
+    const galleryItems = document.querySelectorAll('.gallery-item');
+    if (!galleryItems.length) return;
+
+    let modal = document.getElementById('lightboxModal');
+    if (!modal) {
+      modal = document.createElement('div');
+      modal.id = 'lightboxModal';
+      modal.className = 'lightbox-modal';
+      modal.setAttribute('aria-hidden', 'true');
+      modal.innerHTML = `
+        <div class="lightbox-overlay"></div>
+        <div class="lightbox-content">
+          <button class="lightbox-close" aria-label="Close modal">&times;</button>
+          <div class="lightbox-img-wrapper">
+            <img src="" alt="" class="lightbox-img" />
+          </div>
+          <p class="lightbox-caption"></p>
+        </div>
+      `;
+      document.body.appendChild(modal);
+    }
+
+    const imgEl = modal.querySelector('.lightbox-img');
+    const captionEl = modal.querySelector('.lightbox-caption');
+    const closeBtn = modal.querySelector('.lightbox-close');
+    const overlay = modal.querySelector('.lightbox-overlay');
+
+    const openModal = (imgSrc, altText) => {
+      imgEl.src = imgSrc;
+      imgEl.alt = altText;
+      captionEl.textContent = altText;
+      modal.classList.add('open');
+      modal.setAttribute('aria-hidden', 'false');
+      document.body.style.overflow = 'hidden';
+    };
+
+    const closeModal = () => {
+      modal.classList.remove('open');
+      modal.setAttribute('aria-hidden', 'true');
+      document.body.style.overflow = '';
+      setTimeout(() => { imgEl.src = ''; }, 300);
+    };
+
+    galleryItems.forEach(item => {
+      item.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const img = item.querySelector('img');
+        if (img) openModal(img.src, img.alt || 'Delicacy');
+      });
+    });
+
+    closeBtn.addEventListener('click', closeModal);
+    overlay.addEventListener('click', closeModal);
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && modal.classList.contains('open')) closeModal();
+    });
+  };
+
+  return { init };
+})();
+
 // ── Init All ──
 document.addEventListener('DOMContentLoaded', () => {
   ThemeManager.init();
@@ -407,6 +472,7 @@ document.addEventListener('DOMContentLoaded', () => {
   Countdown.init();
   Particles.init();
   GalleryFilter.init();
+  GalleryLightbox.init();
 });
 
 // Expose for inline HTML usage
